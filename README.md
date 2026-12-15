@@ -39,8 +39,8 @@ The dataset includes customer demographics, subscription details, contract infor
 
 - [x] Project setup and environment configuration
 - [x] Dataset exploration and initial inspection
-- [ ] Data cleaning and preprocessing
-- [ ] Exploratory Data Analysis
+- [x] Data cleaning and preprocessing
+- [x] Exploratory Data Analysis
 - [ ] Feature engineering
 - [ ] Machine learning models
 - [ ] Model evaluation
