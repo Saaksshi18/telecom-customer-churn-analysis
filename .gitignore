@@ -1,11 +1,24 @@
+# Virtual environment
 venv/
 .venv/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Environment variables
 .env
+
+# OS files
 .DS_Store
 Thumbs.db
+
+# Raw and processed datasets
 data/raw/
 data/processed/
+
+# Temporary files
 *.log
