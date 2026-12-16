@@ -2,6 +2,20 @@
 
 A Python machine learning project that analyzes telecom customer data, predicts churn using classification models, and explains individual predictions with SHAP.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Customer Input
+![Customer Input](screenshots/customer-input.png)
+
+### Churn Prediction and SHAP Explanation
+![Prediction and SHAP](screenshots/prediction-shap.png)
+
+### Model Information
+![Model Information](screenshots/model-information.png)
+
 ## Run locally
 
 ```bash
