@@ -2,19 +2,6 @@
 
 A Python machine learning project that analyzes telecom customer data, predicts churn using classification models, and explains individual predictions with SHAP.
 
-## Application Screenshots
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Customer Input
-![Customer Input](screenshots/customer-input.png)
-
-### Churn Prediction and SHAP Explanation
-![Prediction and SHAP](screenshots/prediction-shap.png)
-
-### Model Information
-![Model Information](screenshots/model-information.png)
 
 ## Run locally
 
@@ -123,13 +110,19 @@ The Streamlit application accepts customer details and displays:
 
 Screenshots:
 
-Add screenshots to a `screenshots/` directory and link them here.
+## Application Screenshots
 
-```markdown
+### Dashboard
 ![Dashboard](screenshots/dashboard.png)
-![Prediction](screenshots/prediction.png)
-![SHAP explanation](screenshots/shap-explanation.png)
-```
+
+### Customer Input
+![Customer Input](screenshots/customer-input.png)
+
+### Churn Prediction and SHAP Explanation
+![Prediction and SHAP](screenshots/prediction-shap.png)
+
+### Model Information
+![Model Information](screenshots/model-information.png)```
 
 ## Project structure
 
