@@ -1,0 +1,18 @@
+# Core data analysis
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine learning and model explainability
+scikit-learn
+xgboost
+shap
+joblib
+
+# Streamlit application
+streamlit
+
+# Notebook environment
+jupyter
+ipykernel
